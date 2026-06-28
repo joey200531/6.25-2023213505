@@ -1,0 +1,15 @@
+# ninja log v6
+40	4681	8043682597716570	C:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/timestamp	5473a21f31eb1037
+40	4681	8043682597716570	tree-manager_autogen/timestamp	5473a21f31eb1037
+40	4681	8043682597716570	tree-manager_autogen/mocs_compilation.cpp	5473a21f31eb1037
+40	4681	8043682597716570	C:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/mocs_compilation.cpp	5473a21f31eb1037
+4702	7469	8043682599408341	CMakeFiles/tree-manager.dir/main.cpp.obj	9ca0d6fbb155330e
+4751	6538	8043682599907620	CMakeFiles/tree-manager.dir/treeitem.cpp.obj	8b427f81d94ef091
+53	806	8043682794011226	tree-manager_autogen/timestamp	5473a21f31eb1037
+53	806	8043682794011226	tree-manager_autogen/mocs_compilation.cpp	5473a21f31eb1037
+53	806	8043682794011226	C:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/timestamp	5473a21f31eb1037
+53	806	8043682794011226	C:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/mocs_compilation.cpp	5473a21f31eb1037
+807	3234	8043682795353161	CMakeFiles/tree-manager.dir/tree-manager_autogen/mocs_compilation.cpp.obj	1830b0e33a883107
+837	3589	8043682795649057	CMakeFiles/tree-manager.dir/treemodel.cpp.obj	af7df4218e51cb59
+821	4369	8043682795493493	CMakeFiles/tree-manager.dir/mainwindow.cpp.obj	3dfbf0ac799fb6a5
+4370	4692	8043682830982108	tree-manager.exe	7031c5ffc125ad3d

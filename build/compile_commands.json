@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/joy0531/Documents/6.25/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/include -isystem C:/Qt/6.11.1/mingw_64/include/QtCore -isystem C:/Qt/6.11.1/mingw_64/include -isystem C:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.11.1/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\tree-manager.dir\\tree-manager_autogen\\mocs_compilation.cpp.obj -c C:\\Users\\joy0531\\Documents\\6.25\\build\\tree-manager_autogen\\mocs_compilation.cpp",
+  "file": "C:\\Users\\joy0531\\Documents\\6.25\\build\\tree-manager_autogen\\mocs_compilation.cpp",
+  "output": "CMakeFiles\\tree-manager.dir\\tree-manager_autogen\\mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/joy0531/Documents/6.25/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/include -isystem C:/Qt/6.11.1/mingw_64/include/QtCore -isystem C:/Qt/6.11.1/mingw_64/include -isystem C:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.11.1/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\tree-manager.dir\\main.cpp.obj -c C:\\Users\\joy0531\\Documents\\6.25\\main.cpp",
+  "file": "C:\\Users\\joy0531\\Documents\\6.25\\main.cpp",
+  "output": "CMakeFiles\\tree-manager.dir\\main.cpp.obj"
+},
+{
+  "directory": "C:/Users/joy0531/Documents/6.25/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/include -isystem C:/Qt/6.11.1/mingw_64/include/QtCore -isystem C:/Qt/6.11.1/mingw_64/include -isystem C:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.11.1/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\tree-manager.dir\\mainwindow.cpp.obj -c C:\\Users\\joy0531\\Documents\\6.25\\mainwindow.cpp",
+  "file": "C:\\Users\\joy0531\\Documents\\6.25\\mainwindow.cpp",
+  "output": "CMakeFiles\\tree-manager.dir\\mainwindow.cpp.obj"
+},
+{
+  "directory": "C:/Users/joy0531/Documents/6.25/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/include -isystem C:/Qt/6.11.1/mingw_64/include/QtCore -isystem C:/Qt/6.11.1/mingw_64/include -isystem C:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.11.1/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\tree-manager.dir\\treemodel.cpp.obj -c C:\\Users\\joy0531\\Documents\\6.25\\treemodel.cpp",
+  "file": "C:\\Users\\joy0531\\Documents\\6.25\\treemodel.cpp",
+  "output": "CMakeFiles\\tree-manager.dir\\treemodel.cpp.obj"
+},
+{
+  "directory": "C:/Users/joy0531/Documents/6.25/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -IC:/Users/joy0531/Documents/6.25/build/tree-manager_autogen/include -isystem C:/Qt/6.11.1/mingw_64/include/QtCore -isystem C:/Qt/6.11.1/mingw_64/include -isystem C:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem C:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem C:/Qt/6.11.1/mingw_64/include/QtGui -O3 -DNDEBUG -std=gnu++17 -o CMakeFiles\\tree-manager.dir\\treeitem.cpp.obj -c C:\\Users\\joy0531\\Documents\\6.25\\treeitem.cpp",
+  "file": "C:\\Users\\joy0531\\Documents\\6.25\\treeitem.cpp",
+  "output": "CMakeFiles\\tree-manager.dir\\treeitem.cpp.obj"
+}
+]

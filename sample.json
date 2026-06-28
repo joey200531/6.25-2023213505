@@ -1,0 +1,58 @@
+﻿[
+    {
+        "name": "项目根节点",
+        "type": "root",
+        "children": [
+            {
+                "name": "源代码",
+                "type": "folder",
+                "children": [
+                    { "name": "main.cpp", "type": "leaf" },
+                    { "name": "utils.cpp", "type": "leaf" },
+                    { "name": "utils.h", "type": "leaf" },
+                    {
+                        "name": "模块A",
+                        "type": "folder",
+                        "children": [
+                            { "name": "module_a.cpp", "type": "leaf" },
+                            { "name": "module_a.h", "type": "leaf" }
+                        ]
+                    },
+                    {
+                        "name": "模块B",
+                        "type": "folder",
+                        "children": [
+                            { "name": "module_b.cpp", "type": "leaf" }
+                        ]
+                    }
+                ]
+            },
+            {
+                "name": "文档",
+                "type": "folder",
+                "children": [
+                    { "name": "readme.md", "type": "leaf" },
+                    { "name": "api文档.txt", "type": "leaf" },
+                    { "name": "设计文档.docx", "type": "leaf" }
+                ]
+            },
+            {
+                "name": "资源文件",
+                "type": "folder",
+                "children": [
+                    { "name": "icon.png", "type": "leaf" },
+                    { "name": "config.json", "type": "leaf" },
+                    { "name": "background.jpg", "type": "leaf" }
+                ]
+            },
+            {
+                "name": "测试",
+                "type": "folder",
+                "children": [
+                    { "name": "test_main.cpp", "type": "leaf" },
+                    { "name": "test_utils.cpp", "type": "leaf" }
+                ]
+            }
+        ]
+    }
+]

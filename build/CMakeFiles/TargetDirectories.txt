@@ -1,0 +1,5 @@
+C:/Users/joy0531/Documents/6.25/build/CMakeFiles/tree-manager.dir
+C:/Users/joy0531/Documents/6.25/build/CMakeFiles/edit_cache.dir
+C:/Users/joy0531/Documents/6.25/build/CMakeFiles/rebuild_cache.dir
+C:/Users/joy0531/Documents/6.25/build/CMakeFiles/tree-manager_autogen_timestamp_deps.dir
+C:/Users/joy0531/Documents/6.25/build/CMakeFiles/tree-manager_autogen.dir
